@@ -247,12 +247,13 @@ Escribe una consulta para obtener el nombre, apellido1 y fechaNac de los emplead
 
 Solución:
 ```sql
-select 
-  nombre, 
-  apellido1, 
-  fechaNac
-from empleado
-where fechaNac between '1955-01-01' AND '1965-12-31';
+Select 
+   nombre,
+   apellido1,
+   fechaNac
+From empleado
+Where fechaNac between date('2025-01-01', '-70 years') and date('2025-12-31', '-60 years');
+
 ```
 
 Tabla resultado:
@@ -512,7 +513,7 @@ Tabla resultado:
 | 987987987 |
 | 999887777 |
 
-- La primera consulta devuelve los`dni` de los directores de la tabla `DEPARTAMENTO`
+- La segunda consulta devuelve los`dni` de los directores de la tabla `DEPARTAMENTO`
 
 | dni       |
 | --------- |
